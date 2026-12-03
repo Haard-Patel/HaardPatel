@@ -18,7 +18,7 @@ const locations = [
   {
     country: "Canada",
     city: "FIG.03/ Toronto",
-    coordinates: "52°N · 79°W",
+    coordinates: "44°N · 79°W",
     image: "images/toronto.jpeg",
     alt: "",
   },

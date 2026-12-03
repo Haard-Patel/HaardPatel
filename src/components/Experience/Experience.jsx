@@ -38,7 +38,7 @@ const experiences = [
     points: [
       {
         number: "01",
-        title: "Explortory data analysis (EDA)",
+        title: "Explainatory data analysis (EDA)",
         description:
           "Performed EDA on large datasets of 568K+ customer reviews to examine datasets, qualitatively and quantitatively analyze data, rating distributions, review lenght nd helpfulness ptterns.",
       },
@@ -128,7 +128,7 @@ const experiences = [
       },
       {
         value: "100+",
-        label: "Codebaes Reviewed",
+        label: "Codebases Reviewed",
       },
       {
         value: "7",

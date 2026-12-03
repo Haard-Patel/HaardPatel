@@ -94,7 +94,7 @@ function Toolkit() {
 
             <h2>
               I build software that is{" "}
-              <strong className="toolkit-accent">thoughtful, useful and & grounded </strong>
+              <strong className="toolkit-accent">thoughtful, useful & grounded </strong>
               in real world problems, {" "}
               and keep making{" "}
               <em>things work better.</em>
